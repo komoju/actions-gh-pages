@@ -5,7 +5,7 @@
   ],
   "packageRules": [
     {
-      "automerge": false,
+      "automerge": true,
       "matchUpdateTypes": ["minor", "patch"],
       "automergeStrategy": "squash"
     }
